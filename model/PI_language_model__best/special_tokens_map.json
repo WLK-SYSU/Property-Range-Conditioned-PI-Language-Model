@@ -1,0 +1,6 @@
+{
+  "pad_token": "[PAD]",
+  "unk_token": "[UNK]",
+  "eos_token": "[EOS]",
+  "bos_token": "[BOS]"
+}
